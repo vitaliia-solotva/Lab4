@@ -1,0 +1,42 @@
+### SET 1 ###
+Toy:
+Name: Toy
+Price: 100 UAH
+
+Toy car:
+Name: Car
+Price: 250 UAH
+Brand: BMW
+
+Plush toy:
+Name: Teddy bear
+Price: 180 UAH
+Material: Plush
+
+Plush car:
+Name: Plush car
+Price: 350 UAH
+Brand: Ford
+Material: Fleece
+
+### SET 2 ###
+Toy:
+Name: Doll
+Price: 120 UAH
+
+Toy car:
+Name: Truck
+Price: 300 UAH
+Brand: Volvo
+
+Plush toy:
+Name: Bunny
+Price: 150 UAH
+Material: Cotton
+
+Plush car:
+Name: Plush bus
+Price: 400 UAH
+Brand: Mercedes
+Material: Velvet
+
